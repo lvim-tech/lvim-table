@@ -39,6 +39,8 @@ vim.pack.add({
 require("lvim-table").setup({})
 ```
 
+lvim-pack installs the required plugins by itself (from `lua/lvim-table/pack.lua`); with any other manager list them as above.
+
 ## Table mode
 
 Table mode is **per buffer**:
